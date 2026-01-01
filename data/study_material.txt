@@ -1,0 +1,10 @@
+Python is an interpreted language.
+Lists in Python are ordered collections.
+Dictionaries store key-value pairs.
+Functions are reusable blocks of code.
+Loops are used to repeat a block of code.
+OOP stands for Object-Oriented Programming.
+Variables are used to store data.
+Conditional statements allow decision making.
+Classes define objects in Python.
+Modules are reusable code files.

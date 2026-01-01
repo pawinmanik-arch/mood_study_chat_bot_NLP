@@ -1,0 +1,93 @@
+timestamp,user_input,mood,bot_response
+2025-12-25 20:46:26,How do loops work?,neutral,"Mood detected: neutral
+Tip: Try practicing some problems now.
+Study Info: Loops are used to repeat a block of code."
+2025-12-25 20:46:36,I can not study,neutral,"Mood detected: neutral
+Tip: Try practicing some problems now.
+Study Info: Python is an interpreted language."
+2025-12-25 20:46:45,iam stressed,neutral,"Mood detected: neutral
+Tip: Stay consistent, revise what you studied yesterday.
+Study Info: No relevant info found."
+2025-12-25 20:46:55,i feel like crying,neutral,"Mood detected: neutral
+Tip: Try practicing some problems now.
+Study Info: Python is an interpreted language."
+2025-12-25 20:58:07,Iam extremely happy and want to eat chocolate,happy,"Mood detected: happy
+Tip: Review your notes and share with friends!
+Study Info: Oh, that's wonderful!"
+2025-12-25 20:58:27,i can not concentrate in anything,neutral,"Mood detected: neutral
+Tip: Try practicing some problems now.
+Study Info: I understand that feeling, it"
+2025-12-25 20:59:24,"Hii,How are you?",neutral,"Mood detected: neutral
+Tip: Stay consistent, revise what you studied yesterday.
+Study Info: Hello! As an AI, I don't have feelings, but I'm ready to help you with information about Python!
+
+I can tell you about:
+
+*   **Python being an interpreted language.**
+*   **Lists** as ordered collections.
+*   **Dictionaries** for storing key-value pairs.
+*   **Functions** as reusable blocks of code.
+*   **Loops** for repeating code.
+*   **OOP** (Object-Oriented Programming).
+*   **Variables** for storing data.
+*   **Conditional statements** for decision making.
+*   **"
+2025-12-25 21:03:49,"Hi,Im very sad",stressed,"Mood detected: stressed
+Tip: Take a short break and do some light reading.
+Answer:
+Oh no, I'm so incredibly sorry"
+2025-12-25 21:04:03,Can u chat with me ?,neutral,"Mood detected: neutral
+Tip: Stay consistent, revise what you studied yesterday.
+Answer:
+Hi there! Absolutely, I can chat with you!
+
+I'm here to help you learn, explore ideas, and understand various subjects better. So, whether you want to chat about:
+
+*   **Something you're studying** right now
+*   **A concept you find interesting** and want to know more about
+*   **Tips for studying** or organizing your schoolwork
+*   Or even just **a general question** you have
+
+Feel free to tell me what's on your mind! What would you like to chat about today? 😊"
+2025-12-25 21:05:05,Hi,neutral,"Hi there! 👋
+
+I'm your friendly study assistant, ready"
+2025-12-25 21:05:25,I have an exam scheduled tomorroe,neutral,"Oh, wow, an exam tomorrow! That can be both exciting and a little nerve-wracking.
+
+First off, take a deep breath. You've been working towards this, and you've got this!
+
+To help you make the most of your remaining time and feel prepared, here are a few friendly and educational tips:
+
+1.  **Review, Don"
+2025-12-25 21:05:43,Im so sad,stressed,"Oh no, I'm really sorry to"
+2025-12-25 21:06:16,Hi,neutral,"Hi there! 👋
+
+Thanks for reaching out! I'm here to help you with your studies.
+
+How can I assist you today? Are you working on a particular subject, need help understanding a concept, or maybe looking for some study tips? Just let me know! 😊"
+2025-12-25 21:06:36,Iam really stressed about my biology exam that is scheduled for tomorrow,neutral,"Oh, I completely understand how you're feeling"
+2025-12-25 21:07:41,Hi,neutral,Please ask your question.
+2025-12-25 21:07:57,Im really stresses about the exam that i have for tomorrow,neutral,Focus on getting good rest tonight.
+2025-12-25 21:08:09,i have an biology exam tomorroe,neutral,How can I help you prepare for your biology exam tomorrow?
+2025-12-25 21:08:20,I do not know,neutral,Please state what you do not know or what you
+2025-12-25 21:09:08,i feel so sad,stressed,I'm sorry to hear you're
+2025-12-25 21:09:17,what to do?,neutral,"Review your study materials, complete assignments, or work on an upcoming project."
+2025-12-25 21:10:12,"Iam really stressed,i do now know whom to go to?",neutral,"When you're feeling stressed and don't know who to turn to, consider reaching out to:
+
+*   **Friends or family:** People you trust who can offer support or simply listen.
+*   **A school counselor or advisor:** They are trained to help students manage stress and can provide resources.
+*   **A teacher or mentor:** Someone you respect who might offer guidance or a different perspective.
+*   **A mental health professional:** If stress is persistent and overwhelming, a therapist or counselor can provide strategies and coping mechanisms.
+*   **A crisis hotline or support service:** If you need immediate support.
+
+It'"
+2025-12-25 21:10:42,Hi,neutral,Hello! How can I assist you with your
+2025-12-25 21:11:22,Hi,neutral,Please ask your question.
+2025-12-25 21:11:33,Iam having a really bad day,stressed,"Even on tough days, remember that things"
+2025-12-25 21:12:22,Hi,neutral,I am ready to help you with your studies.
+2025-12-25 21:13:41,Hii,neutral,I am ready to assist you with your studies.
+2025-12-25 21:13:57,Iam really stressed and im having a really bad day today,neutral,"Take a deep breath; you're capable of handling whatever comes your way, and better days are ahead."
+2025-12-25 21:14:12,I have my maths exam tomorrow,neutral,You've got this! Good luck with your maths exam tomorrow.
+2025-12-25 21:14:35,i have not covered my unit4 yet,neutral,You can still effectively cover Unit 4.
+2025-12-25 21:19:40,"Hi,Hello",neutral,I am ready to assist you.
+2025-12-25 21:20:02,I have my english exam tommorrow and it is very difficult,stressed,"It is completely normal to feel stressed before a difficult English exam, but remember how much you have already learned; trust in your preparation, focus on reviewing your strengths, and you will do great."
